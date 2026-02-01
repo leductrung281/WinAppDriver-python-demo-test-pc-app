@@ -1,0 +1,25 @@
+# Automation Test Dependencies for WinAppDriver
+# Python 3.8+ required
+
+# Appium client - kết nối với WinAppDriver
+Appium-Python-Client==3.1.0
+
+# Selenium WebDriver
+selenium==4.15.2
+
+# Test framework
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+
+# Utilities
+python-dotenv==1.0.0
+allure-pytest==2.13.2
+
+# Logging và reporting
+colorlog==6.8.0
+
+
+
+
+
